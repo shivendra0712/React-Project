@@ -1,8 +1,8 @@
 
 const App = () => {
   return (
-    
-    <div>App</div>
+
+    <div style={{ color: 'blue', fontSize: '24px' }}>App</div>
   )
 }
 
